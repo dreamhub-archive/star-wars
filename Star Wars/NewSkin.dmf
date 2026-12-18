@@ -1,0 +1,370 @@
+macro "macro"
+	elem 
+		name = "North+REP"
+		command = ".north"
+	elem 
+		name = "South+REP"
+		command = ".south"
+	elem 
+		name = "East+REP"
+		command = ".east"
+	elem 
+		name = "West+REP"
+		command = ".west"
+	elem 
+		name = "Northeast+REP"
+		command = ".northeast"
+	elem 
+		name = "Northwest+REP"
+		command = ".northwest"
+	elem 
+		name = "Southeast+REP"
+		command = ".southeast"
+	elem 
+		name = "Southwest+REP"
+		command = ".southwest"
+	elem 
+		name = "Center+REP"
+		command = ".center"
+
+
+menu "menu"
+	elem 
+		name = "&File"
+		command = ""
+		saved-params = "is-checked"
+	elem 
+		name = "Who's Online"
+		command = "Who"
+		category = "&File"
+		saved-params = "is-checked"
+	elem 
+		name = ""
+		command = ""
+		category = "&File"
+		saved-params = "is-checked"
+	elem 
+		name = "&Options and Messages...\tF1"
+		command = ".options"
+		category = "&File"
+		saved-params = "is-checked"
+	elem 
+		name = "&Save screenshot...\tF2"
+		command = ".screenshot"
+		category = "&File"
+		saved-params = "is-checked"
+	elem 
+		name = ""
+		command = ""
+		category = "&File"
+		saved-params = "is-checked"
+	elem 
+		name = "&Quit"
+		command = ".quit"
+		category = "&File"
+		saved-params = "is-checked"
+
+
+window "PerkShop"
+	elem "PerkShop"
+		type = MAIN
+		pos = 281,0
+		size = 973x612
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		is-visible = false
+		border = sunken
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "PerkShop"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		image = 'C:\\Users\\Danny\\Desktop\\datapad-ffg.jpg'
+		outer-size = 987x626
+		inner-size = 973x612
+	elem "RPPC"
+		type = OUTPUT
+		pos = 760,440
+		size = 104x24
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = "max-lines"
+	elem "label4"
+		type = LABEL
+		pos = 648,440
+		size = 108x24
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = ""
+		text = "RPP Cost"
+	elem "Type"
+		type = LABEL
+		pos = 648,304
+		size = 84x24
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = ""
+		text = "Type"
+	elem "Type"
+		type = OUTPUT
+		pos = 736,304
+		size = 128x24
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = "max-lines"
+	elem "button2"
+		type = BUTTON
+		pos = 240,46
+		size = 160x26
+		anchor1 = 36,1
+		anchor2 = 65,6
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = "is-checked"
+		text = "Close Database"
+		command = "ClosePublicDatabase"
+	elem "button1"
+		type = BUTTON
+		pos = 648,470
+		size = 216x26
+		anchor1 = 67,88
+		anchor2 = 90,92
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = "is-checked"
+		text = "Purchase Perk"
+		command = "BuySelectedPerk"
+	elem "Reqs"
+		type = OUTPUT
+		pos = 648,368
+		size = 216x68
+		anchor1 = 67,70
+		anchor2 = 90,86
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = "max-lines"
+		link-color = #808080
+		visited-color = #808080
+	elem "label3"
+		type = LABEL
+		pos = 648,336
+		size = 216x25
+		anchor1 = 67,66
+		anchor2 = 90,70
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = ""
+		text = "Perk Requirements"
+	elem "Desc"
+		type = OUTPUT
+		pos = 648,112
+		size = 224x184
+		anchor1 = 67,32
+		anchor2 = 90,65
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = "max-lines"
+		link-color = #808080
+		visited-color = #808080
+	elem "label2"
+		type = LABEL
+		pos = 644,80
+		size = 228x30
+		anchor1 = 67,25
+		anchor2 = 91,30
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = ""
+		text = "Perk Description"
+	elem "Name"
+		type = OUTPUT
+		pos = 673,48
+		size = 167x24
+		anchor1 = 75,15
+		anchor2 = 93,23
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = "max-lines"
+		link-color = #808080
+		visited-color = #808080
+	elem "label1"
+		type = LABEL
+		pos = 584,48
+		size = 78x24
+		anchor1 = 67,15
+		anchor2 = 75,19
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = ""
+		text = "Name:"
+	elem "RPPDisplay"
+		type = LABEL
+		pos = 504,48
+		size = 72x23
+		anchor1 = 75,8
+		anchor2 = 91,13
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = ""
+		text = ""
+	elem "RPPLabel"
+		type = LABEL
+		pos = 418,48
+		size = 78x24
+		anchor1 = 67,8
+		anchor2 = 75,13
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = ""
+		text = "RPP:"
+	elem "PerkShopGrid"
+		type = GRID
+		pos = 93,80
+		size = 547x416
+		anchor1 = 10,8
+		anchor2 = 66,92
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = ""
+		cells = 1x0
+		current-cell = 1,1
+		small-icons = true
+		link-color = #808080
+		visited-color = #808080
+		highlight-color = #808080
+		is-list = true
+
+window "default"
+	elem "default"
+		type = MAIN
+		pos = 281,0
+		size = 640x480
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-default = true
+		saved-params = "pos;size;is-minimized;is-maximized"
+		macro = "macro"
+		menu = "menu"
+	elem "OOCButton"
+		type = BUTTON
+		pos = 352,472
+		size = 96x27
+		anchor1 = 55,98
+		anchor2 = 70,100
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = "is-checked"
+		text = "OOC"
+		command = "OOC"
+	elem "SayButton"
+		type = BUTTON
+		pos = 448,472
+		size = 104x27
+		anchor1 = 70,98
+		anchor2 = 86,100
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = "is-checked"
+		text = "Say"
+		command = "Say"
+	elem "RoleplayButton"
+		type = BUTTON
+		pos = 552,472
+		size = 88x27
+		anchor1 = 86,98
+		anchor2 = 100,100
+		text-color = #808080
+		background-color = #000000
+		border = sunken
+		saved-params = "is-checked"
+		text = "Roleplay"
+		command = "Roleplay"
+	elem "info1"
+		type = INFO
+		pos = 352,0
+		size = 288x216
+		anchor1 = 55,0
+		anchor2 = 100,45
+		text-color = #808080
+		background-color = #000000
+		is-default = true
+		saved-params = ""
+		highlight-color = #c0c0c0
+		tab-text-color = #808080
+		tab-background-color = #000000
+		prefix-color = #808080
+		suffix-color = #808080
+	elem "output"
+		type = OUTPUT
+		pos = 352,208
+		size = 288x264
+		anchor1 = 55,45
+		anchor2 = 100,100
+		background-color = #000000
+		is-default = true
+		saved-params = "max-lines"
+		link-color = #808080
+		visited-color = #808080
+	elem "map1"
+		type = MAP
+		pos = 0,0
+		size = 352x499
+		anchor1 = 0,0
+		anchor2 = 55,100
+		is-default = true
+		saved-params = "zoom;letterbox;zoom-mode"
+
+window "rpwindow"
+	elem "rpwindow"
+		type = MAIN
+		pos = 281,0
+		size = 596x480
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Roleplay Spy"
+		statusbar = false
+		outer-size = 612x519
+		inner-size = 596x480
+	elem "rpoutput"
+		type = OUTPUT
+		pos = 56,48
+		size = 480x392
+		anchor1 = 9,10
+		anchor2 = 90,92
+		text-color = #ffff00
+		background-color = #000000
+		saved-params = "max-lines"
+		link-color = #ffff00
+		visited-color = #888800
+

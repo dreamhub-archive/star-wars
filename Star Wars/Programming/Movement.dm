@@ -1,0 +1,6 @@
+mob/Move() // Move proc
+	if(move) // If the move var is 1...
+		..() // Continue process
+	else // If its not 1...
+		return // Stop movement
+
