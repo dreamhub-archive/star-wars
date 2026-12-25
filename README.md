@@ -20,7 +20,7 @@ Five maps, including Corbos.
 | **Contents** | 46 source files · 5 maps · 235 icon sheets · 2 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/star-wars
+https://atomixentertainment.org/star-wars
 
 > **1 chat log file held back.** This project was archived with
 > its server's own player conversation logs. Those are other people's
